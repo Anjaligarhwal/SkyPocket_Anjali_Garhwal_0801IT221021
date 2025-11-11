@@ -1,0 +1,13 @@
+{
+    "IdentityPoolId": "us-east-1:4b84ac28-b3c4-4073-bd14-a934926a552e",
+    "IdentityPoolName": "SkyPocketIdentity",
+    "AllowUnauthenticatedIdentities": true,
+    "CognitoIdentityProviders": [
+        {
+            "ProviderName": "cognito-idp.us-east-1.amazonaws.com/us-east-1_P8IowO6On",
+            "ClientId": "23qqfr69rqr28222ehuc0qpg4h",
+            "ServerSideTokenCheck": false
+        }
+    ],
+    "IdentityPoolTags": {}
+}

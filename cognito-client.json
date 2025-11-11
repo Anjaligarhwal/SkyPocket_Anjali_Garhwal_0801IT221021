@@ -1,0 +1,19 @@
+{
+    "UserPoolClient": {
+        "UserPoolId": "us-east-1_P8IowO6On",
+        "ClientName": "SkyPocketWebClient",
+        "ClientId": "23qqfr69rqr28222ehuc0qpg4h",
+        "LastModifiedDate": "2025-11-09T11:54:26.993000+05:30",
+        "CreationDate": "2025-11-09T11:54:26.993000+05:30",
+        "RefreshTokenValidity": 30,
+        "TokenValidityUnits": {},
+        "ExplicitAuthFlows": [
+            "ALLOW_USER_PASSWORD_AUTH",
+            "ALLOW_REFRESH_TOKEN_AUTH"
+        ],
+        "AllowedOAuthFlowsUserPoolClient": false,
+        "EnableTokenRevocation": true,
+        "EnablePropagateAdditionalUserContextData": false,
+        "AuthSessionValidity": 3
+    }
+}
